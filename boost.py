@@ -793,6 +793,12 @@ print(f"omega_xgb={omega_xgb:.3f}, omega_prev={omega_prev:.3f}, omega_safe={omeg
 Este reto conecta visión clásica con aprendizaje automático moderno. Hough produce una geometría compacta e interpretable; Gradient Boosting y XGBoost aprenden a convertir esa geometría en una acción de navegación. La validación no debe quedarse en una métrica: también debe considerar robustez, interpretabilidad, latencia y seguridad del robot.
 """
 
+#-------------------------------------------------------
+
+#IMPLEMENTACION CON EL VIDEO TOMADO EN LA PISTA REAL
+
+#----------------------------------------------------------
+
 import os
 
 
